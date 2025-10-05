@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Video Conference</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎥 Video Conference</h1>
+    
+    <div class="controls">
+      <input type="text" id="peer-id" placeholder="Masukkan ID Teman" autocomplete="off" />
+      <button id="call-btn">Panggil</button>
+      <button id="end-btn" disabled>Akhiri</button>
+    </div>
+
+    <div class="video-container">
+      <video id="local-video" autoplay muted playsinline></video>
+      <video id="remote-video" autoplay playsinline></video>
+    </div>
+
+    <div class="my-id">
+      <p><strong>ID Anda:</strong> <span id="my-id-display">-</span></p>
+      <p class="hint">Bagikan ID ini ke teman Anda untuk memulai panggilan.</p>
+    </div>
+  </div>
+
+  <!-- PeerJS dari CDN -->
+  <script src="https://unpkg.com/peerjs@1.4.7/dist/peerjs.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
